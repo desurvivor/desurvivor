@@ -12,7 +12,7 @@
     <samp>
       「 From Netherlands & Germany 」
       <br>
-      「 IT Specialist 」
+      「 Always Bored 」
     </samp>
   </p>
 
