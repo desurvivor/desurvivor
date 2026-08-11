@@ -23,4 +23,6 @@
   <br><br>
 
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,cpp,java,js&theme=dark" alt="Tech"/></a>
+  <br>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=eclipse,idea,visualstudio&theme=dark" alt="Tech"/></a>
 </div>
