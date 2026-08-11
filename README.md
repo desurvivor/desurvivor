@@ -17,9 +17,10 @@
   </p>
 
   <br>
-  <a href="https://github.com/desurvivor?tab=repositories"><img src="https://img.shields.io/github/stars/desurvivor?style=flat&color=2b9348" alt="Stars Badge"/></a>
-  <a href="https://github.com/desurvivor?tab=followers"><img src="https://img.shields.io/github/followers/desurvivor?style=flat&color=2b9348" alt="Followers Badge"/></a>
+  <a href="https://github.com/desurvivor?tab=repositories"><img src="https://img.shields.io/github/stars/desurvivor?style=flat&color=2b9348&label=Stars" alt="Stars Badge"/></a>
+  <img src="https://komarev.com/ghpvc/?username=desurvivor&color=15b03d&label=Profile+Views" alt="Profile Views"/>
+  <a href="https://github.com/desurvivor?tab=followers"><img src="https://img.shields.io/github/followers/desurvivor?style=flat&color=15b03d&label=Followers" alt="GitHub Followers"/></a>
   <br><br>
 
-  [![Tech](https://skillicons.dev/icons?i=cs,cpp,java,js&theme=dark)](https://skillicons.dev)
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,cpp,java,js&theme=dark" alt="Tech"/></a>
 </div>
