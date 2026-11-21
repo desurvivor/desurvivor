@@ -5,9 +5,9 @@
   <a href="https://youtube.com/@de_survivor"><img src="https://img.shields.io/static/v1?label=YouTube&message=de_survivor&color=FF0000&style=flat&logo=youtube&logoColor=white" alt="YouTube Badge"/></a>
   <br><br>
 
-  <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=2000&color=FFFFFF&center=true&width=500&lines=Hey%2C+I'm+de_survivor!;C%23+%7C+C%2B%2B+%7C+Java+%7C+JavaScript;Hey%2C+I'm+de_survivor!" alt="Typing SVG"/>
-  </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=2000&color=FFFFFF&center=true&width=500&lines=Hey%2C+I'm+de_survivor!;still+surviving..." alt="Typing SVG"/>
+</p>
   <p align="center">
     <samp>
       「 From Netherlands & Germany 」
