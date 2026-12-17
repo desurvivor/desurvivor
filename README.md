@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://img.shields.io/static/v1?label=%F0%9F%8C%9F&message=If%20Useful&style=flat&color=BC4E99" alt="Star Badge"/>
   <a href="https://discord.gg/de_survivor"><img src="https://img.shields.io/badge/Discord-Join%20My%20Server-7289DA?style=flat&logo=discord&logoColor=white" alt="Discord Badge"/></a>
-  <a href="https://youtube.com/@git_ashen_relic"><img src="https://img.shields.io/static/v1?label=YouTube&message=Ashen Relic&color=FF0000&style=flat&logo=youtube&logoColor=white" alt="YouTube Badge"/></a>
+  <a href="https://youtube.com/@git_ashen_relic"><img src="https://img.shields.io/static/v1?label=YouTube&message=Ashen_Relic&color=FF0000&style=flat&logo=youtube&logoColor=white" alt="YouTube Badge"/></a>
   <br><br>
 
 <p align="center">
